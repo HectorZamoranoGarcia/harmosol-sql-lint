@@ -1,0 +1,54 @@
+{
+  "name": "harmosol-sql-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency local SQL schema linter that flags schema ambiguities before you connect an LLM (Text-to-SQL).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Héctor Zamorano García <https://harmosol.pages.dev>",
+  "homepage": "https://harmosol.pages.dev/lint",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HectorZamoranoGarcia/harmosol-sql-lint.git"
+  },
+  "keywords": [
+    "sql",
+    "linter",
+    "text-to-sql",
+    "llm",
+    "ddl",
+    "schema",
+    "postgresql",
+    "mysql",
+    "sqlite",
+    "harmosol"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "harmosol-sql-lint": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/lint.test.mjs",
+    "lint:example": "node dist/cli.js examples/ecommerce-bad.sql"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
