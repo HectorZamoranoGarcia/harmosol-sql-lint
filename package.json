@@ -4,8 +4,8 @@
   "description": "Zero-dependency local SQL schema linter that flags schema ambiguities before you connect an LLM (Text-to-SQL).",
   "type": "module",
   "license": "MIT",
-  "author": "Héctor Zamorano García <https://harmosol.pages.dev>",
-  "homepage": "https://harmosol.pages.dev/lint",
+  "author": "Héctor Zamorano García <https://harmosol.dev>",
+  "homepage": "https://harmosol.dev/lint",
   "repository": {
     "type": "git",
     "url": "https://github.com/HectorZamoranoGarcia/harmosol-sql-lint.git"

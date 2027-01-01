@@ -6,8 +6,8 @@ Most Text-to-SQL failures are not "model hallucinations" — they come from cryp
 
 `harmosol-sql-lint` parses your `CREATE TABLE` DDL **locally with zero network calls and zero real data** and scores structural risk signals before you run a single prompt.
 
-- **Try it in your browser (no sign-up, 100% local):** [harmosol.pages.dev/lint](https://harmosol.pages.dev/lint)
-- **See a real reproducible LLM evaluation report (PDF + web):** [harmosol.pages.dev/muestra/informe](https://harmosol.pages.dev/muestra/informe)
+- **Try it in your browser (no sign-up, 100% local):** [harmosol.dev/lint](https://harmosol.dev/lint)
+- **See a real reproducible LLM evaluation report (PDF + web):** [harmosol.dev/muestra/informe](https://harmosol.dev/muestra/informe)
 
 ---
 
@@ -60,7 +60,7 @@ console.log(result.nota, result.tramo, result.hallazgos);
 - **Multi-dialect DDL parser:** auto-detects PostgreSQL, MySQL, SQLite and T-SQL without needing a running database.
 - **Privacy by design:** never reads rows, never makes network requests, zero runtime dependencies.
 
-> **Scope note:** This score measures structural signals in your DDL. It does **not** measure the accuracy of a specific LLM. To measure how Claude, GPT, Gemini, Qwen or DeepSeek actually perform on your schema with deterministic grading and known answers, see [Harmosol](https://harmosol.pages.dev).
+> **Scope note:** This score measures structural signals in your DDL. It does **not** measure the accuracy of a specific LLM. To measure how Claude, GPT, Gemini, Qwen or DeepSeek actually perform on your schema with deterministic grading and known answers, see [Harmosol](https://harmosol.dev).
 
 ---
 
@@ -73,4 +73,4 @@ npm test
 
 ## License
 
-MIT © 2026 [Héctor Zamorano García](https://harmosol.pages.dev)
+MIT © 2026 [Héctor Zamorano García](https://harmosol.dev)

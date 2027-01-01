@@ -24,7 +24,7 @@ Options:
   --min-score <0-100>  Exit with code 1 if score is below threshold
   -h, --help           Show this help
 
-Web UI (100% local in browser): https://harmosol.pages.dev/lint
+Web UI (100% local in browser): https://harmosol.dev/lint
 `);
 }
 
